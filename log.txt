@@ -1,0 +1,5 @@
+Application Log
+Start: Thu Jun 25 20:55:26 2026
+
+
+**** WARNING: could not create G3DWindow class ****
